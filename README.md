@@ -12,12 +12,21 @@
 
 请在pdf文档内将解题思路附上
 
-HW3 Comments from Yali  
+HW3 Comments from Yali
 
 Total: 47/50
 
-2.1 Why do not plot/print sst_anomalies? I don't see this result. (-1p)
+2.1 Why do not plot/print sst\_anomalies? I don't see this result. (-1p)
 
 2.2 Your plot is missing the EI NIno and La Nina threshold line.(-2p)
+
+
+
+HW4 from lijh（30/30）
+
+1\.代码逻辑正确内容完善（10p）
+
+2\.代码逻辑正确，内容完善（20p）
+
 
 
